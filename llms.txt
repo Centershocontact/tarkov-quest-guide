@@ -1,0 +1,43 @@
+# Tarkov Quest Guide
+
+> Tarkov Quest Guide is a free, open-source desktop app for Windows, macOS and Linux that turns every Escape from Tarkov quest into short steps in the right order, plans raids that finish several quests on one map, lists the items to keep and tracks your road to Kappa.
+
+Tarkov Quest Guide is a quest guide and progress tracker for Escape from Tarkov. Its main screen, Next raid, picks the map where you can finish the most open quests in one trip and lists the steps in walking order, with what to bring and which found items to keep. Each quest has a page with the trader, map, level, chain, objectives as short steps with tips, rewards and the other quests you can do in the same raid. The Keep screen lists every item your open and upcoming quests need, with found-in-raid status. Trader quest lines are shown as trees, and the Kappa screen tracks the required quests and every Collector item.
+
+It is for players starting a new season, a new account or a new wipe who want to finish quests in fewer raids and stop selling items they need. It supports PvP and PvE, BEAR and USEC quests, and imports progress from TarkovTracker.
+
+Quest data (list, objectives, requirements) comes from the community API at tarkov.dev; steps and tips are written by the project's contributors in their own words, and every quest page links to the community wiki. The app does not touch the game: progress is ticked by hand, imported, or on Windows optionally read from the game's log files (quests started and completed).
+
+## Key facts
+
+- Price: free, no ads, no paid tier, no account, no telemetry
+- License: MIT (open source); quest steps and tips are MIT too
+- Platforms: Windows 10 / 11, macOS 12+ (Apple Silicon and Intel), Linux (AppImage, .deb); the game doesn't need to be on the same computer
+- Offline: works offline after the first sync of quest data
+- Progress: stored locally; JSON export and import; import from TarkovTracker
+- Network: quest data from tarkov.dev and the update check only
+- Version: 1.0.0
+- Not affiliated with or endorsed by Battlestate Games. Escape from Tarkov is a trademark of Battlestate Games Limited. Not affiliated with tarkov.dev.
+
+## Features
+
+- Next-raid plan by map, sorted by fewest raids or Kappa first
+- Step-by-step quest pages with tips, rewards and quests in the same raid
+- Items to keep (found in raid), with optional hideout items
+- Trader quest trees (Prapor, Therapist, Skier, Peacekeeper, Mechanic, Ragman, Jaeger and others)
+- Kappa and Collector tracker
+- PvP and PvE, BEAR and USEC, level filter
+
+## Common questions
+
+- What order should I do Tarkov quests in? — Unlock traders and the flea market first, then batch quests by map; the Next raid screen does this automatically.
+- Which items should I keep for Tarkov quests? — Everything open and upcoming quests ask for, especially found-in-raid items; the Keep screen lists them.
+- Does it work for Tarkov PvE? — Yes; pick PvE in Settings.
+- Does it update automatically? — On Windows it can read the game's log files for quests started and completed; otherwise tick by hand or import from TarkovTracker.
+- Can I get banned for using it? — It doesn't touch the game process; it is a guide in a separate window.
+
+## Links
+
+- [README](https://github.com/Centershocontact/tarkov-quest-guide#readme): full description, screens, FAQ
+- [Download](https://github.com/Centershocontact/tarkov-quest-guide/releases/latest): Windows installer, macOS DMG, Linux AppImage, SHA-256 checksums
+- [Changelog](https://github.com/Centershocontact/tarkov-quest-guide/blob/main/CHANGELOG.md)

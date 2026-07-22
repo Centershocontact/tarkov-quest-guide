@@ -1,0 +1,49 @@
+name: Bug report
+description: Something is not working in Tarkov Quest Guide
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/Centershocontact/tarkov-quest-guide/issues) first.
+        Tip: *Settings → Copy diagnostics* fills most fields below. It contains no account or profile names.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. PvE, level 12  2. Next raid suggested Customs with Operation Aquarius  3. Therapist doesn't offer that quest yet on my account"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Next raid plan, Quest page / steps, Traders tree, Keep (items), Kappa, Import / export, Game log reading (Windows), Settings, Installer / updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10, macOS (Apple Silicon), macOS (Intel), Linux]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tarkov Quest Guide version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game version and launcher
+      description: Shown in the bottom corner of the game's main menu.
+      placeholder: "1.0.x, PvP / PvE"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Diagnostics / log
+      render: shell

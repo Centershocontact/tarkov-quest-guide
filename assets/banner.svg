@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+  <title id="t">Tarkov Quest Guide — free step-by-step quest guide for Escape from Tarkov</title>
+  <desc id="d">A raid plan for Customs with four steps that get checked off one by one: fuel tanks, the Tarcone office, the dorms and the pocket watch.</desc>
+  <style>
+    .s{font-family:Fraunces,Georgia,'Times New Roman',serif}
+    .a{font-family:Archivo,'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+    .k{animation-duration:8s;animation-iteration-count:infinite;animation-timing-function:steps(1,end)}
+    @keyframes c0{0%,12%{opacity:0}13%,94%{opacity:1}95%,100%{opacity:0}}.c0{animation-name:c0}
+    @keyframes c1{0%,30%{opacity:0}31%,94%{opacity:1}95%,100%{opacity:0}}.c1{animation-name:c1}
+    @keyframes c2{0%,48%{opacity:0}49%,94%{opacity:1}95%,100%{opacity:0}}.c2{animation-name:c2}
+    @keyframes c3{0%,66%{opacity:0}67%,94%{opacity:1}95%,100%{opacity:0}}.c3{animation-name:c3}
+  </style>
+  <rect width="1280" height="400" fill="#efeadf"/>
+  <text class="s" x="64" y="76" font-size="22" font-weight="700" fill="#1f1c17">Quest<tspan fill="#b4462b">Guide</tspan></text>
+  <text class="s" x="62" y="168" font-size="52" font-weight="600" fill="#1f1c17">Every quest,</text>
+  <text class="s" x="62" y="226" font-size="52" font-style="italic" fill="#b4462b">step by step.</text>
+  <text class="a" x="64" y="272" font-size="18" fill="#5c564b">Free Tarkov quest guide and tracker for the new season</text>
+  <text class="a" x="64" y="300" font-size="14" fill="#8f887a">Raid plans by map · items to keep · trader quest lines · Kappa</text>
+  <text class="a" x="64" y="340" font-size="13" fill="#8f887a">Windows · macOS · Linux · open source · not affiliated with Battlestate Games</text>
+  <rect x="676" y="40" width="540" height="310" rx="6" fill="#f7f3ea" stroke="#c9bfab"/>
+  <text class="a" x="696" y="66" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#8f887a">NEXT RAID · <tspan fill="#b4462b">CUSTOMS</tspan> · 4 QUESTS IN ONE TRIP</text>
+  <line x1="677" x2="1215" y1="86" y2="86" stroke="#ddd5c4"/>
+  <text class="s" x="696" y="122" font-size="24" fill="#8f887a">1</text>
+  <text class="a" x="730" y="114" font-size="16" font-weight="600" fill="#1f1c17">Spawn side: big red fuel tanks</text>
+  <text class="a" x="730" y="134" font-size="12.5" font-weight="600" fill="#b4462b">BP Depot · Prapor</text>
+  <rect x="1172" y="108" width="20" height="20" rx="3" fill="none" stroke="#5c564b" stroke-width="1.5"/>
+  <g class="k c0"><rect x="1172" y="108" width="20" height="20" rx="3" fill="#1f1c17"/>
+    <path d="M1177 118.5l3.5 3.5 7-7.5" fill="none" stroke="#efeadf" stroke-width="2.2"/></g>
+  <line x1="677" x2="1215" y1="152" y2="152" stroke="#ddd5c4"/>
+  <text class="s" x="696" y="188" font-size="24" fill="#8f887a">2</text>
+  <text class="a" x="730" y="180" font-size="16" font-weight="600" fill="#1f1c17">Tarcone office, second floor</text>
+  <text class="a" x="730" y="200" font-size="12.5" font-weight="600" fill="#b4462b">Delivery from the Past · Prapor</text>
+  <rect x="1172" y="174" width="20" height="20" rx="3" fill="none" stroke="#5c564b" stroke-width="1.5"/>
+  <g class="k c1"><rect x="1172" y="174" width="20" height="20" rx="3" fill="#1f1c17"/>
+    <path d="M1177 184.5l3.5 3.5 7-7.5" fill="none" stroke="#efeadf" stroke-width="2.2"/></g>
+  <line x1="677" x2="1215" y1="218" y2="218" stroke="#ddd5c4"/>
+  <text class="s" x="696" y="254" font-size="24" fill="#8f887a">3</text>
+  <text class="a" x="730" y="246" font-size="16" font-weight="600" fill="#1f1c17">Dorms, three-story building</text>
+  <text class="a" x="730" y="266" font-size="12.5" font-weight="600" fill="#b4462b">Operation Aquarius · Therapist</text>
+  <rect x="1172" y="240" width="20" height="20" rx="3" fill="none" stroke="#5c564b" stroke-width="1.5"/>
+  <g class="k c2"><rect x="1172" y="240" width="20" height="20" rx="3" fill="#1f1c17"/>
+    <path d="M1177 250.5l3.5 3.5 7-7.5" fill="none" stroke="#efeadf" stroke-width="2.2"/></g>
+  <line x1="677" x2="1215" y1="284" y2="284" stroke="#ddd5c4"/>
+  <text class="s" x="696" y="320" font-size="24" fill="#8f887a">4</text>
+  <text class="a" x="730" y="312" font-size="16" font-weight="600" fill="#1f1c17">Look for the pocket watch</text>
+  <text class="a" x="730" y="332" font-size="12.5" font-weight="600" fill="#b4462b">Checking · Prapor</text>
+  <rect x="1172" y="306" width="20" height="20" rx="3" fill="none" stroke="#5c564b" stroke-width="1.5"/>
+  <g class="k c3"><rect x="1172" y="306" width="20" height="20" rx="3" fill="#1f1c17"/>
+    <path d="M1177 316.5l3.5 3.5 7-7.5" fill="none" stroke="#efeadf" stroke-width="2.2"/></g>
+</svg>

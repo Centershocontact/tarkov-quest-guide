@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a feature or improvement for Tarkov Quest Guide
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "I play with a friend at a different level. I would like a plan for two accounts…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How should it work? If it depends on game data, say where the data comes from.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The idea works without touching the game process
+          required: true
+        - label: Any text it needs can be written by contributors, not copied from another guide
+          required: true

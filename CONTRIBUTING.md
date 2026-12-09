@@ -32,7 +32,6 @@ npm run tauri dev
 - **Steps and tips**: one PR per quest or per map. Write them yourself, check them in a raid on the current game version, and note that version. Keep each step short: where to go and what to do.
 - **Plan logic**: explain how the change affects the order on two or three example accounts (level, finished quests).
 - **Data fixes**: quest names, objectives and requirements come from tarkov.dev; fix them there and only add an override here if the fix is waiting.
-- **UI** changes follow `design/DESIGN.md`: Fraunces for headlines, Archivo for the UI, paper `#efeadf` with one brick accent `#b4462b`, 1 px rules, no gradients, no emoji in the UI. Re-render the screenshots with `python design/render.py .`
 - No new network requests without discussion. Automatic requests are only quest data from tarkov.dev and the update check.
 - Update `CHANGELOG.md` under **Unreleased**.
 

@@ -14,6 +14,15 @@ A maintenance release.
 - Quest list covers the current patch cycle
 - Route planner keeps order after restart
 
+## 1.0.8 — 10 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Quest list covers the current patch cycle
+- Route planner keeps order after restart
+
 ## [1.0.7] - 2026-12-09
 
 ### Added

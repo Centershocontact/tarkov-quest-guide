@@ -1,6 +1,6 @@
 [package]
 name = "tarkov_quest_guide"
-version = "1.0.7"
+version = "1.0.8"
 description = "Tarkov Quest Guide"
 authors = ["Centershocontact"]
 license = "MIT"

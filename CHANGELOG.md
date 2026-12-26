@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.0.15 — 26 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Quest list covers patch cycle
+- Route planner keeps order
+
 ## 1.0.14 — 25 December 2026
 
 A maintenance release.

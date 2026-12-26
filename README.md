@@ -121,9 +121,9 @@ The Kappa container needs a long list of quests and the **Collector** quest from
 
 | Platform | File | Notes |
 |---|---|---|
-| Windows | [`TarkovQuestGuide-Setup-1.0.0-x64.exe`](https://github.com/Centershocontact/tarkov-quest-guide/releases/latest/download/tarkov-quest-guide-portable-1.0.14.exest-guide.zip) | Installer; portable zip on the release page |
-| macOS | [`TarkovQuestGuide-1.0.0-universal.dmg`](https://github.com/Centershocontact/tarkov-quest-guide/releases/latest/download/tarkov-quest-guide-portable-1.0.14.exest-guide.zip) | Apple Silicon and Intel |
-| Linux | [`TarkovQuestGuide-1.0.0-x86_64.AppImage`](https://github.com/Centershocontact/tarkov-quest-guide/releases/latest/download/tarkov-quest-guide-portable-1.0.14.exest-guide.zip) | `.deb` on the release page |
+| Windows | [`TarkovQuestGuide-Setup-1.0.0-x64.exe`](https://github.com/Centershocontact/tarkov-quest-guide/releases/latest/download/tarkov-quest-guide-portable-1.0.15.exe) | Installer; portable zip on the release page |
+| macOS | [`TarkovQuestGuide-1.0.0-universal.dmg`](https://github.com/Centershocontact/tarkov-quest-guide/releases/latest/download/tarkov-quest-guide-portable-1.0.15.exe) | Apple Silicon and Intel |
+| Linux | [`TarkovQuestGuide-1.0.0-x86_64.AppImage`](https://github.com/Centershocontact/tarkov-quest-guide/releases/latest/download/tarkov-quest-guide-portable-1.0.15.exe) | `.deb` on the release page |
 | winget | `winget install TarkovQuestGuide.TarkovQuestGuide` | After the package is accepted |
 
 About 30 MB. Downloads come only from [GitHub Releases](https://github.com/Centershocontact/tarkov-quest-guide/releases), with SHA-256 checksums, built by GitHub Actions from the tagged source.
